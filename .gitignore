@@ -169,7 +169,6 @@ dist
 
 # Stores VSCode versions used for testing VSCode extensions
 
-.vscode-test
 
 # Wrangler build artifacts and cache
 .wrangler/
@@ -189,3 +188,6 @@ dist
 .DS_Store
 
 *.tsbuildinfo
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
